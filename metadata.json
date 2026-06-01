@@ -1,0 +1,6 @@
+{
+  "name": "إدارة عيادة التقويم والمعامل",
+  "description": "تطبيق متكامل بدون إنترنت (Offline-First) لإدارة عيادات ومستلزمات تقويم الأسنان وتتبع طلبات المعامل والتواصل المباشر مع المرضى عبر الواتساب",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

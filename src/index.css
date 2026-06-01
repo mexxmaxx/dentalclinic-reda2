@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;505;700;800&family=JetBrains+Mono:wght@400;500;600;730;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Cairo', 'Tajawal', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* Base custom design colors representing the 'High Density' aesthetic */
+:root {
+  --theme-bg: #E4E3E0;
+  --theme-ink: #141414;
+  --theme-border: #141414;
+  --theme-card: #FFFFFF;
+  --theme-accent: #25D366;
+  --theme-muted: #8c8b88;
+}
+
+.dark {
+  --theme-bg: #141414;
+  --theme-ink: #E4E3E0;
+  --theme-border: #E4E3E0;
+  --theme-card: #1C1C1A;
+  --theme-accent: #25D366;
+  --theme-muted: #7d7c79;
+}
+
+::selection {
+  background-color: var(--theme-ink) !important;
+  color: var(--theme-bg) !important;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--theme-bg);
+  color: var(--theme-ink);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+/* Reset curvatures for brutalist high-density block styling */
+div, button, input, select, textarea, section, aside, header, nav, a, span {
+  /* Only preserve full roundness for specific rounded-full indicator dots */
+}
+
+/* Force flat rounded elements */
+.rounded-xl, .rounded-2xl, .rounded-3xl, .rounded-lg, .rounded-md, .rounded-sm, .rounded {
+  border-radius: 0px !important;
+}
+
+/* Keep fully rounded avatars and indicator bullets round */
+.rounded-full {
+  border-radius: 9999px !important;
+}
+
+/* Uniform dark borders across everything */
+.border-slate-100, .border-slate-200, .border-slate-300, .border-indigo-100, .border-indigo-200, .border-slate-800, .border-slate-805, .border-slate-850 {
+  border-color: var(--theme-border) !important;
+}
+
+.border {
+  border-width: 1px !important;
+  border-color: var(--theme-border) !important;
+}
+
+.border-2 {
+  border-width: 2px !important;
+  border-color: var(--theme-border) !important;
+}
+
+.border-t { border-top-width: 1px !important; border-color: var(--theme-border) !important; }
+.border-b { border-bottom-width: 1px !important; border-color: var(--theme-border) !important; }
+.border-l { border-left-width: 1px !important; border-color: var(--theme-border) !important; }
+.border-r { border-right-width: 1px !important; border-color: var(--theme-border) !important; }
+
+/* Custom class for list items tracking */
+.table-row-brutalist {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--theme-border);
+  transition: all 0.1s ease;
+}
+
+.table-row-brutalist:hover {
+  background-color: var(--theme-ink) !important;
+  color: var(--theme-bg) !important;
+}
+
+.table-row-brutalist:hover * {
+  color: var(--theme-bg) !important;
+}
+
+/* Monospace text */
+.mono {
+  font-family: var(--font-mono) !important;
+  letter-spacing: -0.025em;
+}
+
+/* Status badges design from High Density */
+.status-badge {
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  border: 1px solid currentColor !important;
+  padding: 1px 5px !important;
+  text-transform: uppercase !important;
+  border-radius: 0px !important;
+  display: inline-block;
+}
+
+/* Custom transitions and styles */
+.custom-transition {
+  transition: all 0.1s ease-in-out;
+}
+
+/* Brutalist Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--theme-bg);
+  border-left: 1px solid var(--theme-border);
+  border-top: 1px solid var(--theme-border);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--theme-ink);
+  border: 2px solid var(--theme-bg);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--theme-muted);
+}
